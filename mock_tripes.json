@@ -1,0 +1,3870 @@
+[
+  {
+    "id": 174,
+    "data": {
+      "image": "/data/upload/1/a3311780-20240808_022814.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 44.259,
+        "created_at": "2026-04-22T17:09:19.182441Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 175,
+    "data": {
+      "image": "/data/upload/1/d6974996-20240808_022821.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 42.003,
+        "created_at": "2026-04-22T17:10:21.567705Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 176,
+    "data": {
+      "image": "/data/upload/1/bc5ea0ed-20240808_022829.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 44.286,
+        "created_at": "2026-04-22T18:49:09.254405Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 177,
+    "data": {
+      "image": "/data/upload/1/122e5905-20240808_022836.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 40.552,
+        "created_at": "2026-04-22T18:50:15.244019Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 178,
+    "data": {
+      "image": "/data/upload/1/ba3a7674-20240808_022841.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 31.207,
+        "created_at": "2026-04-22T18:50:51.306898Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 179,
+    "data": {
+      "image": "/data/upload/1/9e5e7597-20240808_022846.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 18.942,
+        "created_at": "2026-04-22T18:51:19.326225Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "data": {
+      "image": "/data/upload/1/9bcbb684-20240808_022850.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 24.475,
+        "created_at": "2026-04-22T18:51:53.693188Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 181,
+    "data": {
+      "image": "/data/upload/1/7e6dc764-20240808_022908.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 73.934,
+        "created_at": "2026-04-22T18:53:30.792371Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 182,
+    "data": {
+      "image": "/data/upload/1/f2367ef7-20240808_022915.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 45.919,
+        "created_at": "2026-04-22T18:54:23.069261Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 183,
+    "data": {
+      "image": "/data/upload/1/75f4dd4d-20240808_022934.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 26.302,
+        "created_at": "2026-04-22T18:54:56.598509Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 184,
+    "data": {
+      "image": "/data/upload/1/00b73281-20240808_022941.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": true,
+        "lead_time": 16.208,
+        "created_at": "2026-04-22T18:55:18.569123Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 185,
+    "data": {
+      "image": "/data/upload/1/e49e1fa6-20240808_022953.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 47.33,
+        "created_at": "2026-04-22T18:56:44.036858Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 186,
+    "data": {
+      "image": "/data/upload/1/7148a446-20240808_023007.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 28.666,
+        "created_at": "2026-04-22T18:57:22.090035Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 187,
+    "data": {
+      "image": "/data/upload/1/754deddd-20240808_023022.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 29.461,
+        "created_at": "2026-04-22T18:58:19.384027Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 188,
+    "data": {
+      "image": "/data/upload/1/7f48b5d8-20240808_023027.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 13.979,
+        "created_at": "2026-04-22T18:58:39.628630Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 189,
+    "data": {
+      "image": "/data/upload/1/959d2c7b-20240808_023042.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 46.397,
+        "created_at": "2026-04-22T18:59:32.861077Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 190,
+    "data": {
+      "image": "/data/upload/1/c597f2cc-20240808_023047.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 12.306,
+        "created_at": "2026-04-22T18:59:51.826525Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 191,
+    "data": {
+      "image": "/data/upload/1/45f77c9f-20240808_023104.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 18.728,
+        "created_at": "2026-04-22T19:00:24.232845Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 192,
+    "data": {
+      "image": "/data/upload/1/cd13a36f-20240808_023110.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 60.849,
+        "created_at": "2026-04-22T19:01:30.071131Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 193,
+    "data": {
+      "image": "/data/upload/1/9b688e87-20240808_023115.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 65.273,
+        "created_at": "2026-04-22T19:02:43.901680Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 194,
+    "data": {
+      "image": "/data/upload/1/b5414f19-20240808_023122.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": true,
+        "lead_time": 16.591,
+        "created_at": "2026-04-22T19:03:05.406575Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 195,
+    "data": {
+      "image": "/data/upload/1/cdf54409-20240808_023127.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 17.837,
+        "created_at": "2026-04-22T19:03:28.398432Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 196,
+    "data": {
+      "image": "/data/upload/1/4660b326-20240808_023132.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 16.285,
+        "created_at": "2026-04-22T19:03:53.901575Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 197,
+    "data": {
+      "image": "/data/upload/1/002599a3-20240808_023140.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 107.723,
+        "created_at": "2026-04-22T19:05:46.128264Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 198,
+    "data": {
+      "image": "/data/upload/1/66468850-20240808_023146.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 29.078,
+        "created_at": "2026-04-22T19:06:39.158820Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 199,
+    "data": {
+      "image": "/data/upload/1/918779b8-20240808_023150.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 13.818,
+        "created_at": "2026-04-22T19:07:00.273482Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 200,
+    "data": {
+      "image": "/data/upload/1/6f12ff3a-20240808_023154.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 26.902,
+        "created_at": "2026-04-22T19:07:36.189597Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 201,
+    "data": {
+      "image": "/data/upload/1/ed62f0ae-20240808_023204.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 17.065,
+        "created_at": "2026-04-22T19:08:00.222836Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 202,
+    "data": {
+      "image": "/data/upload/1/71ff9120-20240808_032721.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 38.778,
+        "created_at": "2026-04-22T19:08:43.705489Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 203,
+    "data": {
+      "image": "/data/upload/1/0ee22a49-20240808_032725.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 22.805,
+        "created_at": "2026-04-22T19:19:55.205755Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 204,
+    "data": {
+      "image": "/data/upload/1/3aa7e140-20240808_032733.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": true,
+        "lead_time": 36.179,
+        "created_at": "2026-04-22T19:09:27.486699Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 205,
+    "data": {
+      "image": "/data/upload/1/877b34dc-20240808_032750.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 17.513,
+        "created_at": "2026-04-22T19:09:49.467994Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 206,
+    "data": {
+      "image": "/data/upload/1/9a049d8d-20240808_032755.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 27.822,
+        "created_at": "2026-04-22T19:10:22.336699Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 207,
+    "data": {
+      "image": "/data/upload/1/aea037fc-20240808_032800.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 46.237,
+        "created_at": "2026-04-22T19:11:12.689745Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 208,
+    "data": {
+      "image": "/data/upload/1/9d340bdc-20240808_032806.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 43.749,
+        "created_at": "2026-04-22T19:12:02.654718Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 209,
+    "data": {
+      "image": "/data/upload/1/90bc48a0-20240808_032814.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 44.341,
+        "created_at": "2026-04-22T19:12:51.870784Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 210,
+    "data": {
+      "image": "/data/upload/1/84eaf44c-20240808_032819.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 20.163,
+        "created_at": "2026-04-22T19:13:42.120225Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 211,
+    "data": {
+      "image": "/data/upload/1/87b3df82-20240808_032825.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 23.297,
+        "created_at": "2026-04-22T19:14:11.047247Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 212,
+    "data": {
+      "image": "/data/upload/1/10294489-20240808_032831.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 28.169,
+        "created_at": "2026-04-22T19:14:46.537261Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 213,
+    "data": {
+      "image": "/data/upload/1/7b03d7f5-20240808_032837.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 1.413,
+        "created_at": "2026-04-22T19:15:10.783332Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 214,
+    "data": {
+      "image": "/data/upload/1/0745dd95-20240808_032844.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 60.04,
+        "created_at": "2026-04-22T19:16:22.741646Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 215,
+    "data": {
+      "image": "/data/upload/1/432d6cc5-20240808_032849.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 40.831,
+        "created_at": "2026-04-22T19:17:08.104826Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 216,
+    "data": {
+      "image": "/data/upload/1/a17a1675-20240808_032859.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 23.996,
+        "created_at": "2026-04-22T19:17:35.877746Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 337,
+    "data": {
+      "image": "/data/upload/1/998d5f2d-20240808_234104.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 65.213,
+        "created_at": "2026-04-22T19:52:46.586656Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 338,
+    "data": {
+      "image": "/data/upload/1/13960cd4-20240808_234114.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 127.104,
+        "created_at": "2026-04-22T19:55:00.226164Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 339,
+    "data": {
+      "image": "/data/upload/1/d59ac9a2-20240808_234248.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 179.958,
+        "created_at": "2026-04-22T19:58:05.797771Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 340,
+    "data": {
+      "image": "/data/upload/1/e350f7ff-20240808_234254.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 88.937,
+        "created_at": "2026-04-22T19:59:42.644841Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 341,
+    "data": {
+      "image": "/data/upload/1/33b29195-20240808_234304.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 101.8,
+        "created_at": "2026-04-22T20:01:35.873167Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 342,
+    "data": {
+      "image": "/data/upload/1/4002d31d-20240808_234310.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 140.514,
+        "created_at": "2026-04-22T20:04:03.729634Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 343,
+    "data": {
+      "image": "/data/upload/1/5f427584-20240808_234316.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 98.632,
+        "created_at": "2026-04-22T20:06:44.658741Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 344,
+    "data": {
+      "image": "/data/upload/1/eb918de4-20240808_234323.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 81.236,
+        "created_at": "2026-04-22T20:08:56.716780Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 345,
+    "data": {
+      "image": "/data/upload/1/69a0a10e-20240808_234353.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 89.019,
+        "created_at": "2026-04-22T20:10:34.732519Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 346,
+    "data": {
+      "image": "/data/upload/1/0a1362d2-20240808_234409.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 44.126,
+        "created_at": "2026-04-22T20:11:24.536407Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 347,
+    "data": {
+      "image": "/data/upload/1/f579532f-20240808_234416.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 71.599,
+        "created_at": "2026-04-22T20:12:49.523673Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 348,
+    "data": {
+      "image": "/data/upload/1/89f9fe82-20240808_234425.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 47.823,
+        "created_at": "2026-04-22T20:13:43.058588Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 349,
+    "data": {
+      "image": "/data/upload/1/c86b315b-20240808_234432.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 30.943,
+        "created_at": "2026-04-22T20:14:20.506848Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 350,
+    "data": {
+      "image": "/data/upload/1/cb46dfa3-20240808_234445.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 36.5,
+        "created_at": "2026-04-22T20:15:06.079655Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 351,
+    "data": {
+      "image": "/data/upload/1/ad75a4d6-20240808_234451.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 33.298,
+        "created_at": "2026-04-22T20:15:49.358974Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 352,
+    "data": {
+      "image": "/data/upload/1/0aa0bd10-20240808_234500.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 99.218,
+        "created_at": "2026-04-22T20:17:32.947333Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 353,
+    "data": {
+      "image": "/data/upload/1/845dd3ea-20240808_234506.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 57.711,
+        "created_at": "2026-04-22T20:18:42.029441Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 354,
+    "data": {
+      "image": "/data/upload/1/41f22aa2-20240808_234511.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 120.804,
+        "created_at": "2026-04-22T20:21:04.021475Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 355,
+    "data": {
+      "image": "/data/upload/1/f5141150-20240808_234520.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 127.328,
+        "created_at": "2026-04-22T20:23:24.675357Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 356,
+    "data": {
+      "image": "/data/upload/1/460d7199-20240808_234530.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 178.479,
+        "created_at": "2026-04-22T20:26:30.230449Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 357,
+    "data": {
+      "image": "/data/upload/1/e37241da-20240808_234537.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 182.992,
+        "created_at": "2026-04-28T17:24:19.457671Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 358,
+    "data": {
+      "image": "/data/upload/1/55b8145d-20240808_234537_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 107.581,
+        "created_at": "2026-04-28T17:26:16.410726Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 359,
+    "data": {
+      "image": "/data/upload/1/27b33b81-20240808_234602.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 162.929,
+        "created_at": "2026-04-28T17:29:07.539857Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 360,
+    "data": {
+      "image": "/data/upload/1/8f125178-20240808_234607.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 71.292,
+        "created_at": "2026-04-28T17:30:23.580004Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 361,
+    "data": {
+      "image": "/data/upload/1/a6fdab29-20240808_234608.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 61.003,
+        "created_at": "2026-04-28T17:39:31.577657Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 362,
+    "data": {
+      "image": "/data/upload/1/436d7876-20240808_234616.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 111.901,
+        "created_at": "2026-04-28T17:41:30.371856Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 363,
+    "data": {
+      "image": "/data/upload/1/a9377161-20240808_234617.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 93.995,
+        "created_at": "2026-04-28T17:43:09.068596Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 364,
+    "data": {
+      "image": "/data/upload/1/e0aa1146-20240808_234625.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 98.12,
+        "created_at": "2026-04-28T17:44:54.033150Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 365,
+    "data": {
+      "image": "/data/upload/1/fb49e4c4-20240808_234625_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 376.114,
+        "created_at": "2026-04-28T17:51:17.571994Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 366,
+    "data": {
+      "image": "/data/upload/1/40983945-20240808_234631_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 221.158,
+        "created_at": "2026-04-28T17:55:46.910592Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 567,
+    "data": {
+      "image": "/data/upload/1/d24ad584-20240808_234607.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 82.785,
+        "created_at": "2026-04-28T17:57:37.482335Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 568,
+    "data": {
+      "image": "/data/upload/1/d750a42e-20240808_234608.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 84.946,
+        "created_at": "2026-04-28T18:01:18.819212Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 569,
+    "data": {
+      "image": "/data/upload/1/90589dd7-20240808_234616.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 145.628,
+        "created_at": "2026-04-28T18:04:49.031507Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 570,
+    "data": {
+      "image": "/data/upload/1/c50cfb35-20240808_234617.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 89.37,
+        "created_at": "2026-04-28T18:06:52.269727Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 571,
+    "data": {
+      "image": "/data/upload/1/269ccc3e-20240808_234625.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 61.939,
+        "created_at": "2026-04-28T18:08:02.906522Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 572,
+    "data": {
+      "image": "/data/upload/1/4003a6cd-20240808_234625_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 26.349,
+        "created_at": "2026-04-28T18:08:33.920120Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 573,
+    "data": {
+      "image": "/data/upload/1/859f4206-20240808_234631_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 50.198,
+        "created_at": "2026-04-28T18:09:28.555987Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 574,
+    "data": {
+      "image": "/data/upload/1/59fac9f8-20240812_174557.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 153.519,
+        "created_at": "2026-04-28T18:12:06.679513Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 575,
+    "data": {
+      "image": "/data/upload/1/b58b735d-20240812_174611.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 366.139,
+        "created_at": "2026-04-28T18:18:20.177159Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 576,
+    "data": {
+      "image": "/data/upload/1/240325b8-20240812_174623.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 181.693,
+        "created_at": "2026-04-28T18:48:08.515047Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 577,
+    "data": {
+      "image": "/data/upload/1/2785ad5f-20240812_174629.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 59.565,
+        "created_at": "2026-04-28T18:49:14.650852Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 578,
+    "data": {
+      "image": "/data/upload/1/c6c9efa2-20240812_174640.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 185.321,
+        "created_at": "2026-04-29T18:31:24.352038Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 579,
+    "data": {
+      "image": "/data/upload/1/9ac6d1df-20240812_174651.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 146.266,
+        "created_at": "2026-04-29T18:34:03.508590Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 580,
+    "data": {
+      "image": "/data/upload/1/cb712ae6-20240812_174700.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 53.909,
+        "created_at": "2026-04-29T18:36:02.496402Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 581,
+    "data": {
+      "image": "/data/upload/1/ffd5f66e-20240812_174706.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 46.898,
+        "created_at": "2026-04-29T18:36:54.243778Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 582,
+    "data": {
+      "image": "/data/upload/1/a417f738-20240812_174713.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 24.588,
+        "created_at": "2026-04-29T18:37:32.115154Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 583,
+    "data": {
+      "image": "/data/upload/1/eff83142-20240812_174719.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 22.04,
+        "created_at": "2026-04-29T18:37:58.849738Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 584,
+    "data": {
+      "image": "/data/upload/1/578b6b0a-20240808_234445.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 21.15,
+        "created_at": "2026-04-29T18:38:24.151638Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 585,
+    "data": {
+      "image": "/data/upload/1/6e254c2e-20240808_234451.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 36.227,
+        "created_at": "2026-04-29T18:40:53.575903Z",
+        "result": []
+      }
+    ]
+  },
+  {
+    "id": 586,
+    "data": {
+      "image": "/data/upload/1/29da7e10-20240808_234500.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 193.588,
+        "created_at": "2026-04-29T18:44:11.338400Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 587,
+    "data": {
+      "image": "/data/upload/1/effa0673-20240808_234506.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 130.518,
+        "created_at": "2026-04-29T18:46:27.727133Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 588,
+    "data": {
+      "image": "/data/upload/1/7552923d-20240808_234511.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 115.968,
+        "created_at": "2026-04-29T18:48:29.056383Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 589,
+    "data": {
+      "image": "/data/upload/1/c9556bd7-20240808_234520.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 90.646,
+        "created_at": "2026-04-29T18:50:04.636526Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 590,
+    "data": {
+      "image": "/data/upload/1/c752b2d5-20240808_234530.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 272.107,
+        "created_at": "2026-04-29T20:06:19.818871Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 591,
+    "data": {
+      "image": "/data/upload/1/585bda58-20240808_234537.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 81.132,
+        "created_at": "2026-04-29T20:09:10.277957Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 592,
+    "data": {
+      "image": "/data/upload/1/c7814e71-20240808_234537_001.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 335.278,
+        "created_at": "2026-04-29T20:15:19.056403Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          },
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 593,
+    "data": {
+      "image": "/data/upload/1/e3ee6751-20240808_020518.jpg"
+    },
+    "annotations": [
+      {
+        "was_cancelled": false,
+        "lead_time": 44.256,
+        "created_at": "2026-04-29T20:16:08.947975Z",
+        "result": [
+          {
+            "value": {
+              "rectanglelabels": [
+                "Tripes"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
